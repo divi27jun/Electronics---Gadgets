@@ -1,0 +1,366 @@
+:root {
+            --primary-color: #032B44;
+            --secondary-color: #16213e;
+            --accent-color: #0f3460;
+            --text-light: #e94560;
+            --text-white: #ffffff;
+            --text-gray: #6c757d;
+            --btnYellow: #F2C464;
+        }
+
+        body {
+             font-family: "Poppins", sans-serif;
+            line-height: 1.6;
+        }
+
+        .navbar {
+            background-color: var(--primary-color);
+            padding: 0.5rem 0;
+        }
+
+        .navbar-brand {
+            color: var(--text-white) !important;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        .navbar-nav .nav-link {
+            color: var(--text-white) !important;
+            margin: 0 1rem;
+            font-weight: 500;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: var(--text-light) !important;
+        }
+
+        .contact-info {
+            background-color: var(--secondary-color);
+            color: var(--text-white);
+            padding: 0.5rem 0;
+            text-align: center;
+        }
+
+        .hero-section {
+            background: var(--text-white);
+            color: var(--text-white);
+            padding: 3rem  0 0;
+            min-height: 500px;
+            padding-top: 140px;
+        }
+
+        .style-collection {
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+
+        .cuisinart-text {
+            font-size: 3rem;
+            font-weight: bold;
+            writing-mode: vertical-rl;
+            text-orientation: mixed;
+            color: var(--text-white);
+        }
+
+        .promo-offer {
+            background: linear-gradient(45deg, var(--accent-color), var(--secondary-color));
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .promo-offer::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 200%;
+            height: 200%;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255, 255, 255, 0.1) 10px,
+                rgba(255, 255, 255, 0.1) 20px
+            );
+            animation: move 20s linear infinite;
+        }
+
+        @keyframes move {
+            0% { transform: translateX(-50px) translateY(-50px); }
+            100% { transform: translateX(50px) translateY(50px); }
+        }
+
+        .promo-offer h2 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .promo-offer h3 {
+            font-size: 1.8rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .feature-bar {
+            background-color: var(--text-light);
+            color: var(--text-white);
+            padding: 1rem 0;
+            text-align: center;
+        }
+
+        .feature-bar h5 {
+            margin: 0;
+            font-weight: bold;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 3rem 0 2rem 0;
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        .product-card {
+            min-width: 300px;
+            background: white;
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            margin-bottom: 2rem;
+            height: 100%;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 200px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            font-size: 3rem;
+            color: var(--text-gray);
+        }
+
+        .service-guarantee {
+            background-color: #f8f9fa;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .faq-section {
+            background-color: #f8f9fa;
+            padding: 3rem 0;
+        }
+
+        .faq-item {
+            margin-bottom: 1rem;
+        }
+
+        .faq-question {
+            background-color: var(--primary-color);
+            color: var(--text-white);
+            padding: 1rem;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-bottom: 0.5rem;
+        }
+
+        .faq-answer {
+            background-color: white;
+            padding: 1rem;
+            border-radius: 5px;
+            display: none;
+        }
+
+        .brand-logos {
+            background-color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .brand-logo {
+            height: 60px;
+            margin: 1rem;
+            opacity: 0.7;
+            transition: opacity 0.3s ease;
+        }
+
+        .brand-logo:hover {
+            opacity: 1;
+        }
+
+        .newsletter-section {
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .newsletter-input {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .footer {
+            background: url(/images/footer-bg.png);
+            color: var(--text-white);
+            padding: 3rem 0 1rem 0;
+        }
+
+        .footer h5 {
+            margin-bottom: 1rem;
+        }
+
+        .footer a {
+            color: var(--text-white);
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            color: var(--btnYellow);
+        }
+
+        .social-icons a {
+            display: inline-block;
+            margin: 0 0.5rem;
+            font-size: 1.5rem;
+        }
+
+        .btn-primary {
+            background-color: var(--text-light);
+            border-color: var(--text-light);
+        }
+
+        .btn-primary:hover {
+            background-color: #d63384;
+            border-color: #d63384;
+        }
+
+
+        .btnLogin{background-color: var(--btnYellow);font-size: 14px;padding: 3px 20px;border-radius: 50px;font-weight: 600;}
+        .btnLogin:hover,.btnSub:hover,.viewBtn:hover{background-color: var(--btnYellow);}
+        .bannerImg{width:100%; object-fit: cover;}
+        .bannerStrip{background-color: var(--primary-color);padding: 15px;margin-top: 10px;}
+        .bannerImgWrap{border: 1px solid #ccc;box-shadow: 0px 2px 3px #ccc;}
+        .bgYellow{background-color: var(--btnYellow); padding: 20px 0;}
+        .bgBlue{background-color: var(--primary-color);}
+        .divLine{background-color:rgba(0, 0, 0, 0.25); height:0.5px; width: 75%;}
+        .btnSub{background-color: var(--btnYellow);}
+        .navbar-toggler{background-color: var(--text-white);}
+        .viewBtn{background-color: var(--btnYellow);position: relative;top: -35px;left: 10%;}
+
+        .about-box {
+      border-radius: 8px;
+      padding: 20px;
+      background: linear-gradient(to right, #f8f9fa, #003366);
+      color: #fff;
+    }
+    .about-box h6 {
+      color: #ffc107;
+      font-weight: 600;
+    }
+    .about-box p {
+      color: #f1f1f1;
+      margin-top: 10px;
+    }
+    .about-image img {
+      max-width: 100%;
+      height: auto;
+    }
+    .aboutSpace{padding-top: 90px;}
+    .aboutSec .productBox:nth-child(odd) .about-box {
+  background: linear-gradient(to right, #f8f9fa, #003366);
+}
+
+.aboutSec .productBox:nth-child(even) .about-box {
+  background: linear-gradient(to right, #003366, #f8f9fa);
+}
+
+.category-card {
+      background-color: #002B45;
+      border-radius: 12px;
+      overflow: hidden;
+      text-align: center;
+      color: #fff;
+      padding: 15px;
+      height: 100%;
+    }
+    .category-card img {
+      max-width: 100%;
+      height: auto;
+    }
+    .category-card h5 {
+      margin-top: 10px;
+      font-weight: 600;
+    }
+    .product-card {
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
+      padding: 15px;
+      text-align: center;
+      transition: transform 0.3s ease;
+      height: 100%;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    .product-card img {
+      max-width: 100%;
+      height: 75px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+    .product-card h6 {
+      font-size: 16px;
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+    .product-card p {
+      margin: 0;
+      font-weight: bold;
+      font-size: 18px;
+      color: #000;
+    }
+    .shopBox{overflow-x: auto; display: flex;
+      gap: 1rem;
+      padding-bottom: 10px;
+      scrollbar-width: thin;}
+
+        @media (max-width: 768px) {
+            .cuisinart-text {
+                font-size: 2rem;
+                writing-mode: horizontal-tb;
+                text-orientation: initial;
+            }
+            
+            .promo-offer h2 {
+                font-size: 1.8rem;
+            }
+            
+            .promo-offer h3 {
+                font-size: 1.4rem;
+            }
+        }
+
+
+        
